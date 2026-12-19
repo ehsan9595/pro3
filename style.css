@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dce8df, #f7f1e4);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #183c32;
+}
+
+.container {
+    width: 100%;
+    max-width: 580px;
+    background-color: #fffdf7;
+    padding: 40px;
+    border-radius: 30px;
+    border: 1px solid #dce2d8;
+    box-shadow: 0 25px 60px rgba(24, 60, 50, 0.1);
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+h1 {
+    grid-column: 1 / -1;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin: 0;
+    color: #183c32;
+}
+
+.description {
+    grid-column: 1 / -1;
+    color: #758479;
+    font-size: 14px;
+    margin: -10px 0 10px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #dce2d8;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #36594b;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #dce2d8;
+    background-color: #f3f5ef;
+    border-radius: 12px;
+    color: #183c32;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #87958a;
+}
+
+input:focus {
+    border-color: #176b50;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px #176b5015;
+}
+
+button {
+    grid-column: 1 / -1;
+    margin-top: 15px;
+    padding: 17px;
+    background-color: #176b50;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #124e3d;
+    box-shadow: 0 8px 20px #176b5030;
+    transform: translateY(-2px);
+}
+
+#message {
+    grid-column: 1 / -1;
+    background-color: #e7f2eb;
+    color: #176b50;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 14px;
+    margin: 0;
+}
+
+#message:empty {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    input {
+        margin-bottom: 10px;
+    }
+}
